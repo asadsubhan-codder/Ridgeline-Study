@@ -1,0 +1,552 @@
+[
+  {
+    "id": "mcr-01-periodic",
+    "title": "Periodic functions: period, amplitude and axis",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 1,
+    "essential": true,
+    "ideas": [
+      "A periodic function repeats the exact same pattern of $y$-values over and over at regular steps of $x$. One full copy of the pattern is called a cycle.",
+      "The period is how long one cycle is, measured left to right: from one peak to the next peak, or from any point to the next point where the pattern starts again.",
+      "The axis is the horizontal line exactly halfway between the highest and lowest values: $y = \\frac{\\max + \\min}{2}$.",
+      "The amplitude is how far the graph rises above the axis (or drops below it): $\\frac{\\max - \\min}{2}$. It is a distance, so it is never negative.",
+      "The range goes from the minimum to the maximum, for example $\\{y \\in \\mathbb{R} \\mid 2 \\le y \\le 10\\}$."
+    ],
+    "videos": [
+      {
+        "id": "oWuEVzdAF3k",
+        "title": "Periodic functions",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-02-sin-cos",
+    "title": "The graphs of y = sin x and y = cos x (in degrees)",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 2,
+    "essential": true,
+    "ideas": [
+      "Five key points for $y = \\sin x$ on one cycle: $(0^\\circ, 0)$, $(90^\\circ, 1)$, $(180^\\circ, 0)$, $(270^\\circ, -1)$, $(360^\\circ, 0)$.",
+      "Five key points for $y = \\cos x$: $(0^\\circ, 1)$, $(90^\\circ, 0)$, $(180^\\circ, -1)$, $(270^\\circ, 0)$, $(360^\\circ, 1)$. Cosine starts at the top.",
+      "Both graphs have period $360^\\circ$, amplitude 1, axis $y = 0$, range $-1 \\le y \\le 1$, and every real number as the domain.",
+      "The cosine graph is the sine graph slid $90^\\circ$ to the left: $\\cos x = \\sin(x + 90^\\circ)$.",
+      "A point on a circle of radius $r$, turned $\\theta$ from $(r, 0)$, lands at $(r\\cos\\theta, r\\sin\\theta)$. That is why spinning wheels make sine waves.",
+      "This whole unit is in degrees. Set your calculator and Desmos to degree mode before you start."
+    ],
+    "videos": [
+      {
+        "id": "l1zog6IP9LA",
+        "title": "Graphing sine and cosine",
+        "author": "JensenMath",
+        "end": 951
+      }
+    ]
+  },
+  {
+    "id": "mcr-03-interpreting",
+    "title": "Reading sinusoidal graphs from real situations",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 3,
+    "essential": true,
+    "ideas": [
+      "A sinusoidal function is a periodic function with a smooth, even wave shape, like $y = \\sin x$.",
+      "Read a real graph like a story: the max and min are the highest and lowest points, the axis is the middle level, the amplitude is how far it swings from the middle, and the period is the time for one full cycle.",
+      "For a wheel: axis height = height of the centre, amplitude = radius, max = centre + radius, min = centre − radius.",
+      "Speed changes only the period. Wheel size changes only the amplitude. Raising the wheel changes only the axis (and the max and min).",
+      "Starting at the bottom, a rider reaches the middle height after $\\frac14$ of a turn, the top after $\\frac12$, the middle again after $\\frac34$, and the bottom after 1 full turn."
+    ],
+    "videos": [
+      {
+        "id": "-LGqUsObWrw",
+        "title": "Interpreting sinusoidal functions",
+        "author": "Ms Havrot"
+      }
+    ]
+  },
+  {
+    "id": "mcr-04-review-u1",
+    "title": "Review: functions, transformations and inverses",
+    "unit": "Unit 1: Functions",
+    "order": 4,
+    "essential": true,
+    "ideas": [
+      "A relation is a function when every $x$ has exactly one $y$ (passes the vertical line test).",
+      "In $y = af(k(x - d)) + c$: $a$ stretches vertically (flips in the $x$-axis if negative), $k$ stretches horizontally by a factor of $\\frac{1}{|k|}$ (flips in the $y$-axis if negative), $d$ shifts right if positive, $c$ shifts up if positive.",
+      "Mapping rule: $(x, y) \\to \\left(\\frac{x}{k} + d,\\ ay + c\\right)$. Stretch and reflect first, then translate.",
+      "To find an inverse, swap $x$ and $y$ and solve for $y$. The graph of $f^{-1}$ is $f$ reflected in the line $y = x$, so the domain and range swap.",
+      "Why now: the same $a$, $k$, $d$, $c$ rules come straight back in Unit 6 for sine and cosine."
+    ],
+    "videos": [
+      {
+        "id": "MjqFvyNkoL8",
+        "title": "Transformations of functions",
+        "author": "JensenMath"
+      },
+      {
+        "id": "JDnQXEvbWck",
+        "title": "Inverse of a function",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-05-transformations",
+    "title": "Transformations of sine and cosine: a, k, d, c",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 5,
+    "essential": true,
+    "ideas": [
+      "$y = a\\sin(k(x - d)) + c$ and $y = a\\cos(k(x - d)) + c$ use exactly the same $a, k, d, c$ rules as Unit 1.",
+      "Amplitude $= |a|$. If $a < 0$ the wave is flipped upside down (reflected in the $x$-axis).",
+      "$k$ sets the period: $\\text{period} = \\frac{360^\\circ}{|k|}$. Bigger $k$ means more squished waves and a shorter period.",
+      "$d$ is the horizontal shift: $(x - 30^\\circ)$ moves the wave right $30^\\circ$, $(x + 30^\\circ)$ moves it left.",
+      "$c$ moves the wave up or down. Axis $y = c$, max $= c + |a|$, min $= c - |a|$.",
+      "Factor before reading $d$: $\\sin(2x - 60^\\circ) = \\sin(2(x - 30^\\circ))$, so the shift is $30^\\circ$ right, not $60^\\circ$."
+    ],
+    "videos": [
+      {
+        "id": "dPNcPTnmuZw",
+        "title": "What a, k, d and c do",
+        "author": "JensenMath",
+        "end": 255
+      },
+      {
+        "id": "l1zog6IP9LA",
+        "title": "Transforming sine and cosine",
+        "author": "JensenMath",
+        "start": 951
+      },
+      {
+        "id": "bRPBImnpr1Y",
+        "title": "The full lesson, slower",
+        "author": "Ms Havrot"
+      }
+    ]
+  },
+  {
+    "id": "mcr-06-sketching",
+    "title": "Sketching a sinusoidal graph from its equation",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 6,
+    "essential": true,
+    "ideas": [
+      "Same order as Unit 1: stretches, compressions and reflections first ($a$ and $k$), translations last ($d$ and $c$).",
+      "Start from the 5 key points of $y = \\sin x$ or $y = \\cos x$ over $0^\\circ$ to $360^\\circ$.",
+      "Map each key point with $(x, y) \\to \\left(\\frac{x}{k} + d,\\ ay + c\\right)$.",
+      "Quick frame before plotting: draw the axis $y = c$, dashed lines at $c + |a|$ and $c - |a|$, and mark one cycle of width $\\frac{360^\\circ}{|k|}$ starting at $x = d$.",
+      "If a function starts at $x = 0$ and runs $n$ full cycles, the domain is $0 \\le x \\le n \\times \\text{period}$."
+    ],
+    "videos": [
+      {
+        "id": "dPNcPTnmuZw",
+        "title": "Sketching from the equation",
+        "author": "JensenMath",
+        "start": 255
+      }
+    ]
+  },
+  {
+    "id": "mcr-07-equation",
+    "title": "Finding the equation from a graph or a table",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 7,
+    "essential": true,
+    "ideas": [
+      "Read four things off the graph or table: the max, the min, the period, and where a cycle starts.",
+      "$a = \\frac{\\max - \\min}{2}$, $c = \\frac{\\max + \\min}{2}$, $k = \\frac{360^\\circ}{\\text{period}}$.",
+      "Cosine is easiest when you can see a max: $d$ is the $x$-value of a max. For sine, $d$ is where the graph crosses the axis going up.",
+      "Many equations can describe the same graph (sine or cosine, different $d$). Test yours by plugging in one point from the graph.",
+      "If the graph starts at a minimum, $y = -a\\cos(k(x - d)) + c$ with $d$ at the minimum works well."
+    ],
+    "videos": [
+      {
+        "id": "_ZcxZozR31M",
+        "title": "Finding the equation from a graph",
+        "author": "JensenMath",
+        "start": 413
+      }
+    ]
+  },
+  {
+    "id": "mcr-08-review-u2a",
+    "title": "Review: polynomials and factoring",
+    "unit": "Unit 2: Algebraic expressions",
+    "order": 8,
+    "essential": true,
+    "ideas": [
+      "To test if two polynomials are equivalent, expand and simplify both. One $x$-value where they give different answers proves they are not equivalent.",
+      "Factoring order: common factor first, then trinomial, difference of squares, perfect square, or grouping (for four terms).",
+      "$a^2 - b^2 = (a - b)(a + b)$ and $a^2 + 2ab + b^2 = (a + b)^2$.",
+      "For $ax^2 + bx + c$: find two numbers that multiply to $ac$ and add to $b$, split the middle term, then group.",
+      "Treat a repeated bracket as one letter: in $3(a + b)^2 - 7(a + b) + 2$, let $m = a + b$ and factor $3m^2 - 7m + 2$."
+    ],
+    "videos": [
+      {
+        "id": "-rNLoegrnRQ",
+        "title": "Common factoring",
+        "author": "JensenMath",
+        "end": 408
+      },
+      {
+        "id": "-rNLoegrnRQ",
+        "title": "Trinomials, difference of squares, perfect squares",
+        "author": "JensenMath",
+        "start": 722,
+        "end": 1835
+      }
+    ]
+  },
+  {
+    "id": "mcr-09-modelling",
+    "title": "Modelling Ferris wheels and tides",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 9,
+    "essential": true,
+    "ideas": [
+      "Sketch first: mark the max, the min and the times they happen before writing any equation.",
+      "Ferris wheel: $a$ = radius, $c$ = height of the centre, period = time for one turn, $k = \\frac{360^\\circ}{\\text{period}}$.",
+      "If the rider starts at the bottom at $t = 0$, the quickest model is $h(t) = -a\\cos(kt) + c$.",
+      "Tides: high tide is the max, low tide is the min, and high to the next low is half a period.",
+      "Use the story's units (seconds, hours, metres), and limit the domain to the time the situation lasts."
+    ],
+    "videos": [
+      {
+        "id": "vA9cXLhgRz8",
+        "title": "Ferris wheel, building and tide problems",
+        "author": "JensenMath",
+        "end": 1010
+      }
+    ]
+  },
+  {
+    "id": "mcr-10-review-u2b",
+    "title": "Review: rational expressions and their graphs",
+    "unit": "Unit 2: Algebraic expressions",
+    "order": 10,
+    "essential": false,
+    "ideas": [
+      "Factor everything first, then cancel common factors. Cancel factors (things multiplied), never terms (things added).",
+      "Restrictions: every $x$ that makes any denominator zero, including factors you cancelled. When dividing, the numerator of the second fraction gives restrictions too.",
+      "Multiply: factor, cancel, multiply across. Divide: flip the second fraction and multiply.",
+      "Add or subtract: get a common denominator, then combine the numerators. Put brackets around a numerator you are subtracting.",
+      "Graphs: a factor that cancels makes a hole; a factor left in the denominator makes a vertical asymptote."
+    ],
+    "videos": [
+      {
+        "id": "mAwa7bnJJEY",
+        "title": "Simplifying and restrictions",
+        "author": "JensenMath"
+      },
+      {
+        "id": "334cPqK-C50",
+        "title": "Multiplying",
+        "author": "JensenMath"
+      },
+      {
+        "id": "1hQjmCk7TtQ",
+        "title": "Adding and subtracting",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-11-review-u3a",
+    "title": "Review: quadratics, max/min and zeros",
+    "unit": "Unit 3: Quadratic functions",
+    "order": 11,
+    "essential": true,
+    "ideas": [
+      "Vertex form $f(x) = a(x - h)^2 + k$ has vertex $(h, k)$. It's a max if $a < 0$ and a min if $a > 0$.",
+      "Complete the square to get vertex form: factor $a$ out of the $x$ terms, then add and subtract $\\left(\\frac{b}{2}\\right)^2$ inside the bracket.",
+      "Quadratic formula for $ax^2 + bx + c = 0$: $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+      "Discriminant $b^2 - 4ac$: positive means 2 zeros, zero means 1 zero, negative means no zeros.",
+      "A quadratic with zeros $r$ and $s$ is $f(x) = a(x - r)(x - s)$. Use one more point to find $a$."
+    ],
+    "videos": [
+      {
+        "id": "t38kZ2NSbg4",
+        "title": "Completing the square",
+        "author": "JensenMath"
+      },
+      {
+        "id": "ch6nBu7MPQQ",
+        "title": "The quadratic formula",
+        "author": "JensenMath"
+      },
+      {
+        "id": "SGUP6BkA870",
+        "title": "The discriminant",
+        "author": "JensenMath",
+        "start": 1112,
+        "end": 1241
+      }
+    ]
+  },
+  {
+    "id": "mcr-12-solving",
+    "title": "Solving problems with sinusoidal models",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 12,
+    "essential": false,
+    "ideas": [
+      "To find a value at a given time, substitute $t$ into the model and evaluate (calculator in degree mode).",
+      "To find when something happens, find where the curve meets a horizontal line (Desmos shows intersection points). There is usually one or two answers in every cycle.",
+      "Repeats: anything that happens at time $t$ happens again at $t + \\text{period}$, $t + 2 \\times \\text{period}$, and so on.",
+      "By symmetry, a sinusoidal graph spends exactly half of each cycle above its axis and half below.",
+      "Explain numbers in context: amplitude = how far above or below the middle, $c$ = the middle level, period = time per cycle."
+    ],
+    "videos": [
+      {
+        "id": "KOOORDz_AYw",
+        "title": "Ferris wheel and temperature problems",
+        "author": "Mad Maths"
+      },
+      {
+        "id": "vA9cXLhgRz8",
+        "title": "One more: a wind turbine",
+        "author": "JensenMath",
+        "start": 1010
+      }
+    ]
+  },
+  {
+    "id": "mcr-13-review-u3b",
+    "title": "Review: radicals, inverse of a quadratic, linear-quadratic systems",
+    "unit": "Unit 3: Quadratic functions",
+    "order": 13,
+    "essential": false,
+    "ideas": [
+      "Simplify a radical by pulling out perfect squares: $\\sqrt{75} = \\sqrt{25 \\cdot 3} = 5\\sqrt{3}$. Only like radicals can be added.",
+      "Multiply: $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$. Expand radical binomials the same way you expand $(x + 1)(x - 4)$.",
+      "Rationalize: multiply top and bottom by the radical, or by the conjugate for a binomial: $(a + \\sqrt{b})(a - \\sqrt{b}) = a^2 - b$.",
+      "Inverse of $f(x) = a(x - h)^2 + k$: swap $x$ and $y$, then solve. Restrict the domain of $f$ so the inverse is a function, and pick the matching $\\pm$ branch.",
+      "Line meets parabola: set them equal, move everything to one side, and use the discriminant to count intersections (2, 1 or 0)."
+    ],
+    "videos": [
+      {
+        "id": "twG5TkG8GIM",
+        "title": "Radicals",
+        "author": "JensenMath"
+      },
+      {
+        "id": "dfN8TilRFtE",
+        "title": "Inverse of a quadratic",
+        "author": "Anil Kumar"
+      },
+      {
+        "id": "NnZ65skFlAk",
+        "title": "Linear-quadratic systems",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-14-review-u4a",
+    "title": "Review: exponent laws and exponential graphs",
+    "unit": "Unit 4: Exponential functions",
+    "order": 14,
+    "essential": true,
+    "ideas": [
+      "Exponent laws: $a^m a^n = a^{m + n}$, $\\frac{a^m}{a^n} = a^{m - n}$, $(a^m)^n = a^{mn}$, $a^0 = 1$, $a^{-n} = \\frac{1}{a^n}$.",
+      "Rational exponents: $a^{\\frac{m}{n}} = \\left(\\sqrt[n]{a}\\right)^m$. Take the root first to keep the numbers small.",
+      "$y = b^x$ is growth if $b > 1$ and decay if $0 < b < 1$. It passes through $(0, 1)$, has asymptote $y = 0$, and range $y > 0$.",
+      "$y = a(b)^{k(x - d)} + c$ has horizontal asymptote $y = c$, using the same transformation rules as Unit 1.",
+      "From a table with equal $x$-steps, divide consecutive $y$-values: a constant ratio is the base $b$."
+    ],
+    "videos": [
+      {
+        "id": "fYI4uDrbEW0",
+        "title": "Exponent laws",
+        "author": "JensenMath",
+        "start": 63,
+        "end": 966
+      },
+      {
+        "id": "fYI4uDrbEW0",
+        "title": "Negative and fraction exponents",
+        "author": "JensenMath",
+        "start": 966,
+        "end": 1676
+      },
+      {
+        "id": "hCWymDG7724",
+        "title": "Exponential graphs",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-15-review-u4b",
+    "title": "Review: exponential equations and applications",
+    "unit": "Unit 4: Exponential functions",
+    "order": 15,
+    "essential": false,
+    "ideas": [
+      "Solve by writing both sides as powers of the same base, then set the exponents equal: $2^{3x} = 2^{x + 4} \\Rightarrow 3x = x + 4$.",
+      "Know your powers: $4, 8, 16, 32$ are powers of 2; $9, 27, 81$ are powers of 3; $25, 125$ are powers of 5.",
+      "Growth and decay: $A = A_0(1 + r)^t$ and $A = A_0(1 - r)^t$, with $r$ as a decimal.",
+      "Half-life: $A = A_0\\left(\\frac12\\right)^{\\frac{t}{h}}$. Doubling: $A = A_0(2)^{\\frac{t}{d}}$. Use the same time units everywhere.",
+      "Compound interest: $A = P(1 + i)^n$, where $i$ is the rate per period and $n$ the number of periods (quarterly: rate ÷ 4, years × 4)."
+    ],
+    "videos": [
+      {
+        "id": "zdf3uU8kJ38",
+        "title": "Exponential equations (skip any part with logs: that is Grade 12)",
+        "author": "JensenMath"
+      },
+      {
+        "id": "LPs5RL1Sq0k",
+        "title": "Doubling time and half-life",
+        "author": "IntoMath"
+      },
+      {
+        "id": "e5nwJKUc3bA",
+        "title": "Growth and decay word problems",
+        "author": "The Organic Chemistry Tutor"
+      }
+    ]
+  },
+  {
+    "id": "mcr-16-review-u5a",
+    "title": "Review: trig ratios, special angles and identities",
+    "unit": "Unit 5: Trigonometry",
+    "order": 16,
+    "essential": true,
+    "ideas": [
+      "SOH CAH TOA, plus the reciprocals: $\\csc\\theta = \\frac{1}{\\sin\\theta}$, $\\sec\\theta = \\frac{1}{\\cos\\theta}$, $\\cot\\theta = \\frac{1}{\\tan\\theta}$.",
+      "Special triangles: 45-45-90 has sides $1, 1, \\sqrt{2}$; 30-60-90 has sides $1, \\sqrt{3}, 2$ (the side 1 is opposite $30^\\circ$).",
+      "Angles past $90^\\circ$: find the reference angle, then the sign from CAST (Q1 all positive, Q2 sin, Q3 tan, Q4 cos).",
+      "For a point $(x, y)$ on the terminal arm: $r = \\sqrt{x^2 + y^2}$, $\\sin\\theta = \\frac{y}{r}$, $\\cos\\theta = \\frac{x}{r}$, $\\tan\\theta = \\frac{y}{x}$.",
+      "Proving identities: use $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$ and $\\sin^2\\theta + \\cos^2\\theta = 1$. Work on each side separately; don't move terms across the equals sign.",
+      "Solving $\\sin\\theta = k$ for $0^\\circ \\le \\theta \\le 360^\\circ$ usually gives two angles."
+    ],
+    "videos": [
+      {
+        "id": "b7x5dPhdtoE",
+        "title": "Special triangles",
+        "author": "JensenMath"
+      },
+      {
+        "id": "OQx4XQWEsB8",
+        "title": "Angles past 90° and CAST",
+        "author": "JensenMath",
+        "end": 1067
+      },
+      {
+        "id": "91O3vKGigDE",
+        "title": "Proving identities",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-17-review-u5b",
+    "title": "Review: sine law, cosine law and the ambiguous case",
+    "unit": "Unit 5: Trigonometry",
+    "order": 17,
+    "essential": false,
+    "ideas": [
+      "Sine law $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$: use it when you know a side and its opposite angle, plus one more piece.",
+      "Cosine law $c^2 = a^2 + b^2 - 2ab\\cos C$: use it for two sides and the angle between them, or for all three sides.",
+      "Ambiguous case (two sides and an acute angle not between them, angle $A$ opposite side $a$): find $h = b\\sin A$. If $a < h$: no triangle. $a = h$: one right triangle. $h < a < b$: two triangles. $a \\ge b$: one triangle.",
+      "If the given angle $A$ is obtuse, there is one triangle when $a > b$ and none otherwise.",
+      "Bearings are measured clockwise from north. Draw a big labelled diagram first; in 3D problems, split the picture into flat triangles."
+    ],
+    "videos": [
+      {
+        "id": "KQ5j4Tl_mWA",
+        "title": "Sine law",
+        "author": "JensenMath",
+        "start": 425
+      },
+      {
+        "id": "-2wLuC6qY58",
+        "title": "Cosine law",
+        "author": "JensenMath",
+        "start": 456
+      },
+      {
+        "id": "AKyb4Y4k0ks",
+        "title": "The ambiguous case",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-18-review-u6",
+    "title": "Unit 6 wrap-up: sinusoidal functions chapter review",
+    "unit": "Unit 6: Sinusoidal functions",
+    "order": 18,
+    "essential": false,
+    "ideas": [
+      "For $y = a\\sin(k(x - d)) + c$: amplitude $|a|$, period $\\frac{360^\\circ}{|k|}$, horizontal shift $d$, axis $y = c$.",
+      "Max $= c + |a|$ and min $= c - |a|$. From a graph: $a = \\frac{\\max - \\min}{2}$ and $c = \\frac{\\max + \\min}{2}$.",
+      "Sketch: stretch and reflect first, translate last, and map the five key points.",
+      "Equation from a graph: cosine with $d$ at a max is usually the quickest.",
+      "Real situations: max and min are the extremes, the axis is the middle level, and the period is the time for one cycle."
+    ],
+    "videos": [
+      {
+        "id": "wEp1AW_SujU",
+        "title": "Unit 6 review",
+        "author": "Hamilton Math"
+      }
+    ]
+  },
+  {
+    "id": "mcr-19-exam-1",
+    "title": "Exam practice 1: Units 1 to 3 mixed",
+    "unit": "Exam practice",
+    "order": 19,
+    "essential": true,
+    "ideas": [
+      "Exam mode: no notes, a timer running, and show every step the way you would on the real test.",
+      "Function notation: substitute carefully with brackets, e.g. $f(-2) = 2(-2)^2 - 3(-2)$.",
+      "Factor first whenever you see a rational expression, and keep the restrictions from the original.",
+      "Quadratic formula answers: simplify the radical, then divide every term by the denominator.",
+      "After marking, sort your misses into \"didn't know it\" and \"careless\". The careless ones are the cheapest marks to win back."
+    ],
+    "videos": [
+      {
+        "id": "yEPVEfUVrF4",
+        "title": "All of Grade 11 math, part 1",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-20-exam-2",
+    "title": "Exam practice 2: Units 4 to 6 mixed",
+    "unit": "Exam practice",
+    "order": 20,
+    "essential": true,
+    "ideas": [
+      "Exponentials: same base, then set the exponents equal. Check that the answer works in the original equation.",
+      "Trig: draw the angle and the reference triangle every time; CAST gives the sign.",
+      "Triangles: side and opposite angle known means sine law; SAS or SSS means cosine law. Watch for the ambiguous case.",
+      "Sinusoidal: amplitude $|a|$, period $\\frac{360^\\circ}{|k|}$, axis $y = c$, shift $d$ (factor first).",
+      "Last step of exam prep: redo your come-back list questions until each one is right twice."
+    ],
+    "videos": [
+      {
+        "id": "A9peFTbopxY",
+        "title": "All of Grade 11 math, part 2",
+        "author": "JensenMath"
+      }
+    ]
+  },
+  {
+    "id": "mcr-00-start-check",
+    "title": "Math starting check: what do you already know?",
+    "unit": "Starting check",
+    "order": 21,
+    "essential": false,
+    "ideas": [
+      "This isn't a test and nothing is marked against you. It finds out which review units you can skip and which ones need time.",
+      "Nine problems, one per topic. Give each about 4 minutes, then move on.",
+      "If you don't know how to start, press Not sure. A lucky guess would hide a topic you need."
+    ],
+    "videos": []
+  }
+]

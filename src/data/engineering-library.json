@@ -1,0 +1,502 @@
+[
+  {
+    "id": "tej-01-electricity-ohms-law",
+    "title": "Electricity basics, Ohm's law and power",
+    "unit": "Electronics",
+    "order": 1,
+    "ideas": [
+      "A circuit is a closed loop: a power source, a path (wires) and a load (LED, motor, resistor). Break the loop anywhere, like an open switch or a blown fuse, and the current stops everywhere.",
+      "Three quantities run everything. Voltage $V$ (volts, V) is the push. Current $I$ (amps, A) is how much charge flows per second. Resistance $R$ (ohms, $\\Omega$) is how hard the path fights back. Water picture: pump pressure, flow rate, a narrow pipe.",
+      "Ohm's law: $V = IR$. Rearranged: $I = \\frac{V}{R}$ and $R = \\frac{V}{I}$. More voltage means more current; more resistance means less current. Always use amps, not milliamps: $20\\text{ mA} = 0.02\\text{ A}$.",
+      "Power is how fast energy gets used, in watts (W): $P = VI$. Mixing in Ohm's law gives $P = I^2R = \\frac{V^2}{R}$. More power in a resistor means more heat.",
+      "Electrons really flow from the negative terminal to the positive one. Circuit diagrams use conventional current, drawn from + to −. Batteries give DC (one direction only); wall outlets give AC (the direction keeps flipping).",
+      "Conductors (copper, silver, aluminum) have free electrons. Insulators (rubber, glass) don't. Semiconductors (silicon) are in between, and they're what LEDs, transistors and chips are made of."
+    ],
+    "videos": [
+      {
+        "id": "HsLLq6Rm5tU",
+        "title": "Ohm's law: the basics",
+        "author": "The Engineering Mindset"
+      },
+      {
+        "id": "NxxNu9Cek1E",
+        "title": "Ohm's law with power (watts), more examples",
+        "author": "The Organic Chemistry Tutor"
+      }
+    ]
+  },
+  {
+    "id": "tej-03-resistor-calculation",
+    "title": "Resistor colour codes and choosing a resistor",
+    "unit": "Electronics",
+    "order": 3,
+    "ideas": [
+      "Colour digits: Black 0, Brown 1, Red 2, Orange 3, Yellow 4, Green 5, Blue 6, Violet 7, Grey 8, White 9. Memory line: 'Better Be Right Or Your Great Big Venture Goes West'.",
+      "4-band resistor: band 1 and band 2 are digits, band 3 is the multiplier (how many zeros to add), band 4 is the tolerance. 5-band: three digits, then the multiplier, then the tolerance. Yellow-Violet-Orange-Gold is $47 \\times 1000 = 47\\text{ k}\\Omega \\pm 5\\%$.",
+      "As a tolerance band, gold is $\\pm 5\\%$, silver $\\pm 10\\%$ and brown $\\pm 1\\%$. As a multiplier, gold means $\\times 0.1$ and silver means $\\times 0.01$.",
+      "Tolerance is how far the real value can be from the label: $1\\text{ k}\\Omega \\pm 10\\%$ can really be anywhere from 900 to 1100 $\\Omega$. Measure resistors out of the circuit to check.",
+      "Resistor for an LED: $R = \\frac{V_S - V_F}{I}$. Here $V_S$ is the supply voltage, $V_F$ the LED's voltage drop (from its datasheet or your measurement), and $I$ its current in amps. Yellow LED on 9 V: $\\frac{9 - 2}{0.035} = 200\\ \\Omega$.",
+      "Two LEDs in series: subtract both drops, $R = \\frac{V_S - (V_{F1} + V_{F2})}{I}$. LEDs in parallel: give each branch its own resistor. Without one, the LED takes too much current and burns out."
+    ],
+    "videos": [
+      {
+        "id": "GLD7AgAYqwA",
+        "title": "Reading 4-band resistor colours",
+        "author": "Engineering Technology Simulation Learning Videos"
+      },
+      {
+        "id": "UWx2BEx7xyI",
+        "title": "Choosing a resistor for an LED",
+        "author": "DigiKey"
+      },
+      {
+        "id": "Qlayua3yjuE",
+        "title": "LEDs and their resistors, in more depth",
+        "author": "GreatScott!"
+      }
+    ]
+  },
+  {
+    "id": "tej-04-multimeters-breadboards",
+    "title": "Multimeters, batteries and breadboards",
+    "unit": "Electronics",
+    "order": 4,
+    "ideas": [
+      "Multimeter leads: black always goes in COM. Red goes in the port for what you're measuring (the V/Ω port for voltage, resistance and continuity). V with a straight line is DC (batteries); V with a wavy line (~) is AC.",
+      "The range numbers (200m, 2000m, 20, 200) are the biggest value each setting can read. For a 6 V battery pack, use 20 on the DC volts side. If the meter shows mV, switch the range so it reads in V.",
+      "Voltage is measured across a part (one probe on each side, + to +). Current is measured in series (the meter becomes part of the path). Resistance is measured in isolation: take the part out, with no power.",
+      "Continuity mode beeps when two points are connected. Use it to find broken wires and to learn how a breadboard is wired inside.",
+      "Breadboard: the long power rails (red + and blue −, also called ground) run the full length. Each short 5-hole terminal strip is connected inside; the centre gap separates the two halves. A part's two legs must sit in different strips, or the part is shorted.",
+      "Battery safety: never join + to − directly, and never build a circuit with no load (that's a short circuit). Use matching cells. If you notice smoke, a burning smell, a hot wire or a bloated battery, unplug immediately and tell the teacher. Tape the leads apart when you pack up."
+    ],
+    "videos": [
+      {
+        "id": "W6mixXsn-Vc",
+        "title": "How a breadboard works",
+        "author": "LeftyMaker"
+      },
+      {
+        "id": "TdUK6RPdIrA",
+        "title": "Using a multimeter",
+        "author": "Ratchets And Wrenches"
+      }
+    ]
+  },
+  {
+    "id": "tej-05-pot-ldr-transistor",
+    "title": "Potentiometers, LDRs and transistors",
+    "unit": "Electronics",
+    "order": 5,
+    "ideas": [
+      "A fixed resistor always has the same value. A potentiometer (a variable resistor) has 3 pins: VCC, output (the middle pin, called the wiper) and GND. Turning the knob slides the wiper along a resistive track and changes the resistance, like a dimmer.",
+      "Keep a fixed resistor in an LED dimmer. Turned all the way one direction, the pot gives almost 0 Ω, and the LED would burn out.",
+      "An LDR (photoresistor) has lower resistance in brighter light: several megaohms in the dark, a few hundred ohms in bright light. That happens because light gives electrons enough energy to jump the band gap in the semiconductor.",
+      "Active components can control or amplify current or add power (transistors, ICs). Passive components only use, store or give off energy (resistors, capacitors, LDRs).",
+      "Analog signals are continuous (any value). Digital signals are only 0 or 1 (off or on). Transistors are tiny switches that flip very fast, and combining them builds logic gates.",
+      "An NPN transistor has three legs: collector, base and emitter. A small current into the base lets a much larger current flow from collector to emitter. Always put a resistor on the base to limit that small current."
+    ],
+    "videos": [
+      {
+        "id": "sWbSeJmUFfw",
+        "title": "Potentiometers",
+        "author": "Automatedo"
+      },
+      {
+        "id": "2fvXW4OEWLE",
+        "title": "LDRs (light sensors)",
+        "author": "Simply Electronics"
+      },
+      {
+        "id": "zpyK5Hy8d0c",
+        "title": "NPN and PNP transistors",
+        "author": "The Engineering Mindset"
+      },
+      {
+        "id": "fmSC0NoaG_I",
+        "title": "Voltage dividers",
+        "author": "Simply Electronics"
+      },
+      {
+        "id": "WRm2oUw4owE",
+        "title": "A transistor as a switch",
+        "author": "GreatScott!"
+      }
+    ]
+  },
+  {
+    "id": "tej-06-capacitors-555",
+    "title": "Capacitors and the 555 timer",
+    "unit": "Electronics",
+    "order": 6,
+    "ideas": [
+      "A capacitor is two conducting plates with an insulator between them. Hook it to a battery and it charges up to the battery's voltage; later it can let that charge out in a quick burst (camera flash, smoothing power).",
+      "Capacitance is measured in farads (F). 1 F is huge, so you'll see $\\mu$F ($10^{-6}$ F), nF ($10^{-9}$ F) and pF ($10^{-12}$ F). A bigger capacitor stores more charge, so an LED stays on longer after the switch opens. Polarized capacitors have + and − legs, like an LED.",
+      "Latches and flip-flops remember a state. In an SR latch, S = 1 sets Q to 1 and R = 1 resets Q to 0. With both at 0 it keeps its last state; both at 1 is avoided.",
+      "The 555 timer IC has three modes. Bistable: the output stays HIGH or LOW until you set or reset it (1 bit of memory). Monostable: one timed HIGH pulse each time it's triggered. Astable: it flips between HIGH and LOW forever, like a clock.",
+      "Astable timing: $T_h = 0.693(R_1 + R_2)C$, $T_l = 0.693\\,R_2 C$, $f = \\frac{1.44}{(R_1 + 2R_2)C}$. Use ohms and farads ($10\\ \\mu\\text{F} = 0.00001$ F). Bigger R or C means slower blinking."
+    ],
+    "videos": [
+      {
+        "id": "z-Mrzw_QVNE",
+        "title": "Capacitors in series and parallel",
+        "author": "Simply Electronics"
+      },
+      {
+        "id": "qfWIjb48mjE",
+        "title": "The three 555 timer modes",
+        "author": "element14 presents"
+      },
+      {
+        "id": "-aQH0ybMd3U",
+        "title": "The SR latch",
+        "author": "Computer Science Lessons"
+      }
+    ]
+  },
+  {
+    "id": "tej-07-number-systems",
+    "title": "Number systems: binary, octal and hex",
+    "unit": "Digital Logic",
+    "order": 7,
+    "ideas": [
+      "Decimal is base 10, with columns 1, 10, 100, 1000 ($10^0, 10^1, 10^2, 10^3$). Binary is base 2, with columns 1, 2, 4, 8, 16, 32, 64, 128 ($2^0$ to $2^7$) and only the digits 0 and 1 (off and on).",
+      "Binary to decimal: add up the column values that have a 1. $1101_2 = 8 + 4 + 0 + 1 = 13$.",
+      "Decimal to binary: take the biggest column that fits, subtract it, and repeat. Write 1 for each column you used and 0 for the rest. $203 = 128 + 64 + 8 + 2 + 1 = 11001011_2$.",
+      "Octal is base 8 (digits 0-7), and each octal digit is exactly 3 bits. Hex is base 16 (0-9, then A = 10 up to F = 15), and each hex digit is exactly 4 bits: $3B_{16} = 0011\\ 1011_2$.",
+      "8 bits make 1 byte. One byte holds 0 to 255, which is why IP address numbers stop at 255."
+    ],
+    "videos": [
+      {
+        "id": "FFDMzbrEXaE",
+        "title": "Decimal, binary, octal and hex",
+        "author": "The Organic Chemistry Tutor"
+      },
+      {
+        "id": "tSLKOKGQq0Y",
+        "title": "Binary to hex, more examples",
+        "author": "The Organic Chemistry Tutor"
+      }
+    ]
+  },
+  {
+    "id": "tej-08-binary-arithmetic",
+    "title": "Binary arithmetic",
+    "unit": "Digital Logic",
+    "order": 8,
+    "ideas": [
+      "Adding: $0+0=0$, $0+1=1$, $1+1=10_2$ (write 0, carry 1), $1+1+1=11_2$ (write 1, carry 1).",
+      "Subtracting: when you need $0 - 1$, borrow from the next column. A borrow brings 2, not 10, so $10_2 - 1 = 1$.",
+      "Multiplying works like long multiplication, but every row is either all 0s or a shifted copy of the top number. Add the rows in binary. Multiplying by $10_2$ just shifts everything one place left (it doubles the number).",
+      "Check every answer by converting to decimal: $1101 + 1011 = 11000$ means $13 + 11 = 24$. It matches.",
+      "Negative numbers: the one's complement flips every bit. The two's complement flips every bit and then adds 1. In 8 bits, $84 = 01010100$, so $-84 = 10101100_2$."
+    ],
+    "videos": [
+      {
+        "id": "C5EkxfNEMjE",
+        "title": "Adding and subtracting in binary",
+        "author": "The Organic Chemistry Tutor"
+      },
+      {
+        "id": "pMhnNDWh8s0",
+        "title": "Multiplying in binary",
+        "author": "Andy Math"
+      },
+      {
+        "id": "vfY7bN_3VKw",
+        "title": "Subtracting with two's complement",
+        "author": "John Phillips"
+      }
+    ]
+  },
+  {
+    "id": "tej-09-logic-gates-adders",
+    "title": "Logic gates and adders",
+    "unit": "Digital Logic",
+    "order": 9,
+    "ideas": [
+      "Gates take 0/1 inputs and give a 0/1 output. AND ($A \\cdot B$) is 1 only if both inputs are 1. OR ($A + B$) is 1 if at least one input is 1. NOT ($\\overline{A}$) flips the input.",
+      "NAND and NOR are AND and OR followed by a NOT. NAND is 0 only when both inputs are 1. NOR is 1 only when both inputs are 0.",
+      "XOR ($A \\oplus B$) is 1 when the inputs are different. XNOR is 1 when they're the same.",
+      "A truth table lists every input combination and its output. 2 inputs give 4 rows, 3 inputs give 8, and $n$ inputs give $2^n$.",
+      "A half adder adds two bits: Sum = $A \\oplus B$ (XOR) and Carry = $A \\cdot B$ (AND). $1 + 1$ gives Sum 0, Carry 1, which is $10_2$.",
+      "Gate chips: 7400 NAND, 7402 NOR, 7404 NOT (hex inverter), 7408 AND, 7432 OR, 7486 XOR. (The handout's 7408 label says NOR, but its drawing, and the real chip, is AND.)"
+    ],
+    "videos": [
+      {
+        "id": "INEtYZqtjTo",
+        "title": "Logic gates",
+        "author": "Spanning Tree"
+      },
+      {
+        "id": "hExfiB_UFzA",
+        "title": "Half adders and full adders",
+        "author": "Computer Tech at Hutch Tech"
+      },
+      {
+        "id": "RbmFEa6w4zk",
+        "title": "Every logic gate in 12 minutes",
+        "author": "Brain Station Advanced"
+      }
+    ]
+  },
+  {
+    "id": "tej-10-boolean-algebra",
+    "title": "Boolean algebra",
+    "unit": "Digital Logic",
+    "order": 10,
+    "ideas": [
+      "Boolean expressions write gate circuits in maths: AND $A \\cdot B$, OR $A + B$, NOT $\\overline{A}$, NAND $\\overline{A \\cdot B}$, NOR $\\overline{A + B}$, XOR $A \\oplus B = A\\cdot\\overline{B} + \\overline{A}\\cdot B$.",
+      "Order of operations: brackets, then NOT, then AND, then OR. So $A + B \\cdot C$ means $A + (B \\cdot C)$.",
+      "To write the expression for a diagram, start at the output gate and work backwards toward the inputs. Put brackets around each gate you substitute in.",
+      "To find the output, plug in 0s and 1s. A truth table with one column per sub-expression keeps you from making mistakes.",
+      "Two expressions are equal if their truth tables match on every row, e.g. $A \\cdot B = B \\cdot A$. Handy rules: $A \\cdot \\overline{A} = 0$, $A + \\overline{A} = 1$, $A \\cdot 1 = A$, $A + 0 = A$."
+    ],
+    "videos": [
+      {
+        "id": "cElozbxsaGo",
+        "title": "From a gate diagram to an expression",
+        "author": "Stephen Mendes"
+      },
+      {
+        "id": "W7YTfLaPWRY",
+        "title": "De Morgan's laws, with the proof",
+        "author": "ALL ABOUT ELECTRONICS",
+        "end": 464
+      }
+    ]
+  },
+  {
+    "id": "tej-11-kmaps-basics",
+    "title": "Karnaugh maps: 2 and 3 inputs",
+    "unit": "Digital Logic",
+    "order": 11,
+    "ideas": [
+      "A K-map is a truth table redrawn as a grid, one cell for each input combination: 2 inputs give 4 cells, 3 give 8, 4 give 16.",
+      "Label the rows and columns 00, 01, 11, 10, so only one bit changes between neighbours. Never use 00, 01, 10, 11.",
+      "Circle groups of 1s in rectangles of 1, 2, 4 or 8 cells. Make each group as big as you can. Groups may overlap, and they can wrap around the edges.",
+      "For each group, keep only the variables that stay the same across the whole group (1 means $A$, 0 means $\\overline{A}$). Any variable that changes drops out.",
+      "Join the group terms with OR. Example: $A\\cdot B + A\\cdot\\overline{B}$ has 1s in the whole $A = 1$ column, so it simplifies to just $A$."
+    ],
+    "videos": [
+      {
+        "id": "lw1STgKUpW0",
+        "title": "Building a K-map and solving 2 inputs",
+        "author": "ALL ABOUT ELECTRONICS",
+        "start": 120,
+        "end": 680
+      },
+      {
+        "id": "A2Kypcw7EMk",
+        "title": "A 3-input K-map",
+        "author": "Learn Electronics Online"
+      }
+    ]
+  },
+  {
+    "id": "tej-12-kmaps-4-input",
+    "title": "Karnaugh maps: 4 inputs",
+    "unit": "Digital Logic",
+    "order": 12,
+    "ideas": [
+      "4 inputs give 16 cells: AB across the top (00, 01, 11, 10) and CD down the side (00, 01, 11, 10).",
+      "A group of 8 leaves 1 variable in its term, a group of 4 leaves 2, a pair leaves 3, and a single cell keeps all 4.",
+      "The map wraps around: the left edge touches the right edge and the top touches the bottom, so the four corner cells can make one group of 4.",
+      "Every 1 must be in at least one group. Never circle a 0.",
+      "Handout example: rows CD = 01 and CD = 11 are all 1s, which is a group of 8 where only D stays the same. So that group is just $D$."
+    ],
+    "videos": [
+      {
+        "id": "YJSqf_Z024w",
+        "title": "4-input K-maps",
+        "author": "Computer Science Lessons"
+      },
+      {
+        "id": "QNq6gfaWoNM",
+        "title": "A full 4-input example",
+        "author": "Learn Electronics Online"
+      }
+    ]
+  },
+  {
+    "id": "tej-13-decoders-7-segment",
+    "title": "Decoders and 7-segment displays",
+    "unit": "Digital Logic",
+    "order": 13,
+    "ideas": [
+      "A binary decoder takes an $n$-bit input and turns on exactly one of $2^n$ outputs. With 2 buttons (2 bits) it lights one of 4 LEDs.",
+      "An integrated circuit (IC) packs many transistors, resistors, diodes and capacitors onto one small silicon chip built for one job.",
+      "BCD (binary-coded decimal) writes each digit 0-9 as 4 bits: $1001$ = 9. The codes 1010 to 1111 aren't valid BCD digits.",
+      "A 7-segment display is 7 LEDs labelled a-g. A 7-segment decoder/driver chip turns a BCD input into the right segments. On that chip, LT (lamp test) lights every segment to check them, and the CC/CA pin must match your display type (common cathode or common anode).",
+      "Each segment is an LED, so each one needs its own resistor, which means at least 7. For 3 V at 20 mA from 6 V: $R = \\frac{6 - 3}{0.02} = 150\\ \\Omega$."
+    ],
+    "videos": [
+      {
+        "id": "e5JHiHOsUlE",
+        "title": "What a binary decoder does",
+        "author": "Electrical4U"
+      },
+      {
+        "id": "XCJqoae4hgY",
+        "title": "Driving a 7-segment display",
+        "author": "element14 presents"
+      },
+      {
+        "id": "smeUN1Bxj3M",
+        "title": "The 7-segment truth table",
+        "author": "Neso Academy"
+      }
+    ]
+  },
+  {
+    "id": "tej-14-ip-addresses",
+    "title": "IP addresses and subnet masks",
+    "unit": "Networking",
+    "order": 14,
+    "ideas": [
+      "An IP (Internet Protocol) address is a unique number that labels a device on a network so data can find it, like a postal address for data.",
+      "IPv4 is 32 bits, split into 4 bytes of 8 bits. Each byte is written in decimal, with dots between them: 192.168.14.23. Each part goes from 0 to 255, giving about 4.3 billion addresses ($2^{32}$).",
+      "To read one, convert each 8-bit chunk: $11000000 = 192$ and $10101000 = 168$.",
+      "IPv6 has 128 bits, written in hexadecimal as 8 groups of 4 hex digits with colons between (32 hex digits in total). That's about $3.4 \\times 10^{38}$ addresses, because IPv4 is running out.",
+      "A subnet mask marks the network part with 1s and the host part with 0s. With 255.255.255.0, the first three numbers are the network and the last is the device. Same network: devices talk directly. Different network: the data goes through a router.",
+      "Phones and laptops get a new IP address each time they join a different network."
+    ],
+    "videos": [
+      {
+        "id": "s_Ntt6eTn94",
+        "title": "IP addresses, masks and the binary behind them",
+        "author": "PowerCert",
+        "end": 470
+      },
+      {
+        "id": "UjOXLg7HauQ",
+        "title": "MAC address vs IP address",
+        "author": "Eye on Tech"
+      },
+      {
+        "id": "S43CFcpOZSI",
+        "title": "DHCP, step by step",
+        "author": "CertBros"
+      }
+    ]
+  },
+  {
+    "id": "tej-15-cryptography",
+    "title": "Cryptography",
+    "unit": "Networking",
+    "order": 15,
+    "ideas": [
+      "Encryption turns readable plaintext into scrambled ciphertext. Only someone with the right key can decrypt it.",
+      "A Caesar cipher shifts every letter by the same amount (shift 3: A → D). With so few shifts to try, plus letter-frequency clues, it's easy to break by itself. Adding extra steps, like swapping letters around, makes it stronger.",
+      "Symmetric encryption uses the same key to lock and unlock. The hard part is getting that key to the other person safely.",
+      "Asymmetric (public-key) encryption uses two keys. The public key is shared freely and encrypts; the private key stays secret and decrypts. It's like a mailbox: anyone can drop a letter in, but only the owner can open it. Diffie-Hellman lets two people agree on a shared secret over a public connection.",
+      "A hash turns any text into a fixed-length fingerprint. The same input always gives the same hash, but you can't work backwards. Websites store password hashes, not the passwords.",
+      "The padlock and https in a browser mean SSL/TLS is encrypting the connection. A certificate authority vouches that the site is who it says it is."
+    ],
+    "videos": [
+      {
+        "id": "sMOZf4GN3oc",
+        "title": "The Caesar cipher",
+        "author": "Khan Academy"
+      },
+      {
+        "id": "AQDCe585Lnc",
+        "title": "Asymmetric encryption",
+        "author": "Simply Explained"
+      },
+      {
+        "id": "2BldESGZKB8",
+        "title": "Hashing",
+        "author": "Lisk"
+      }
+    ]
+  },
+  {
+    "id": "tej-16-pseudocode",
+    "title": "Pseudocode",
+    "unit": "Programming",
+    "order": 16,
+    "ideas": [
+      "Pseudocode is a plan for a program written in plain language and laid out like code. You get the logic right before worrying about the exact syntax.",
+      "The building blocks: sequence (steps in order), selection (IF / ELSE IF / ELSE), repetition (WHILE or REPEAT loops), and variables to remember values like brightness.",
+      "In an IF / ELSE IF chain, only the first true branch runs, so check the most specific case first (for example 'both buttons pressed' before 'button 1 pressed').",
+      "Microcontroller programs run in a forever loop: read the inputs, decide, set the outputs, repeat.",
+      "Trace your pseudocode with test values, including the edges (exactly 300, button held vs released), to catch bugs before you build."
+    ],
+    "videos": [
+      {
+        "id": "qfckDdsEIq8",
+        "title": "What pseudocode is and how to write it",
+        "author": "Learn with Whiteboard"
+      },
+      {
+        "id": "preyTbKXDoQ",
+        "title": "Working through a practice question",
+        "author": "MrBrownCS",
+        "start": 657,
+        "end": 1399
+      }
+    ]
+  },
+  {
+    "id": "tej-17-arduino",
+    "title": "Arduino review",
+    "unit": "Programming",
+    "order": 17,
+    "ideas": [
+      "Every sketch has setup(), which runs once (pinMode, Serial.begin), and loop(), which repeats forever.",
+      "digitalWrite(pin, HIGH or LOW) switches an output like an LED on or off. digitalRead(pin) reads a button as HIGH or LOW. analogRead(A0-A5) reads 0-1023 from a pot or LDR. analogWrite(pin, 0-255) sets PWM output on the ~ pins (dimming, colour mixing).",
+      "PWM fakes in-between voltages by switching on and off very fast. The duty cycle (the percent of time it's on) sets the brightness, so analogWrite(pin, 127) is about half.",
+      "INPUT_PULLUP switches on a built-in resistor: an unpressed button (wired to GND) reads HIGH and a pressed one reads LOW, with no extra resistor needed.",
+      "Use if / else if / else when only one choice should happen. Separate if statements can all run, which is the bug in the handout's Warm/Hot/Very Hot code."
+    ],
+    "videos": [
+      {
+        "id": "PC15jBx2UxI",
+        "title": "Reading a button",
+        "author": "Tinkercad"
+      },
+      {
+        "id": "JRt3oGPeOWA",
+        "title": "INPUT vs INPUT_PULLUP",
+        "author": "Brad Henson"
+      },
+      {
+        "id": "-EDYMQ9lczA",
+        "title": "Reading a potentiometer",
+        "author": "Tinkercad"
+      },
+      {
+        "id": "wUabmQXiF8k",
+        "title": "The map() function",
+        "author": "Circuit Crush"
+      }
+    ]
+  },
+  {
+    "id": "tej-18-design-thinking",
+    "title": "Design, user experience and ethics",
+    "unit": "Design & Society",
+    "order": 18,
+    "ideas": [
+      "The Double Diamond has 4 stages. Discover: research the users and their needs. Define: narrow down to the real problem. Develop: come up with lots of possible solutions. Deliver: prototype, test, evaluate and choose.",
+      "Testing and feedback aren't the finish line. When a test shows a problem, loop back and improve.",
+      "A pain point is a moment where a user struggles to finish their task. Find those and fix them.",
+      "Qualitative research (interviews, observation, focus groups, user stories) answers WHY. Quantitative research (surveys, polls, rating scales, existing data) answers WHAT, WHO and HOW MANY.",
+      "User testing methods: A/B testing (two versions, two groups), moderated testing (you guide the user) and think-aloud testing (the user talks through what they're doing). Set measurable success criteria first, like 'finds an item in 15 seconds or less'.",
+      "Avoid bias: test a wide group (not just friends), only test people who'd really use it, use more than one method, and keep the data anonymous.",
+      "Computer engineers follow codes like the IEEE Code of Ethics and the ACM Code of Ethics. Big themes: avoid harm, be honest, be fair (don't discriminate), respect privacy, and keep confidential information safe."
+    ],
+    "videos": [
+      {
+        "id": "fYOPjWWDZHk",
+        "title": "The Double Diamond",
+        "author": "uxtoast"
+      },
+      {
+        "id": "n8MnoJyl3W4",
+        "title": "Usability testing",
+        "author": "NNgroup"
+      }
+    ]
+  }
+]
